@@ -1,6 +1,6 @@
 # Introduction to APIs
 
-**Note**: This is not a comprehensive list. This just includes the "mainsteam" toolchains that are commonly used in the legacy community.
+**Note**: This is not a comprehensive list. This just includes the "main-stream" toolchains that are commonly used in the legacy community.
 
 These cons are relevant to all toolchains/APIs, unless stated otherwise.
 - Cons:
