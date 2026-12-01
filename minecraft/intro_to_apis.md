@@ -70,7 +70,7 @@ These cons are relevant to all toolchains/APIs, unless stated otherwise.
   - Big and general purpose, you'll be able to do just about whatever you want with the API, within standard modding expectations.
 - Cons
   - **Only available for b1.7.3.** There are no plans to support other versions at the time of writing.
-  - The current flattening (named IDs instead of number IDs, ala >r1.7) implmentation will noticeably affect game performance unless you're on relatively mid-end hardware or above.
+  - The current flattening (named IDs instead of number IDs, ala >r1.7) implementation will noticeably affect game performance unless you're on relatively mid-end hardware or above.
     - This makes server lag much more noticeable.
   - **Intrusive.** Doesn't play particularly nicely with other modding APIs unless they're made with StAPI in mind.
   - Still in alpha, and has (usually minor) bugs that can cause headaches from time to time.
